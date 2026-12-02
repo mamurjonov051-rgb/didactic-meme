@@ -1,0 +1,162 @@
+*{box-sizing:border-box}
+:root{--bg:#080b16;--panel:#111729;--panel2:#151e33;--line:rgba(174,190,230,.13);--text:#f4f6ff;--muted:#929bb5;--orange:#ff7548;--violet:#8d79ff;--cyan:#55d6e8}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 80% 10%,rgba(95,75,190,.18),transparent 35%),radial-gradient(ellipse at 10% 90%,rgba(255,100,65,.10),transparent 35%);pointer-events:none}
+.stars{position:fixed;inset:0;pointer-events:none;opacity:.4;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#8c9acb 1px,transparent 1px);background-size:90px 90px,137px 137px;background-position:0 0,35px 45px}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.hidden{display:none!important}
+.login-wrap{position:relative;z-index:1;max-width:1180px;min-height:100vh;margin:auto;padding:48px 24px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:28px}
+.login-card{padding:44px 46px;background:rgba(17,23,41,.92);border:1px solid var(--line);border-radius:26px;box-shadow:0 25px 90px #0008;backdrop-filter:blur(18px)}
+.brand-mark{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#ff8752,#a94dff);display:grid;place-items:center;font:700 26px 'Space Grotesk';box-shadow:0 8px 30px #ff754844}
+.brand-mark span{font-size:12px;position:absolute;margin:-22px 0 0 25px;color:#fff}
+.eyebrow{font-size:10px;letter-spacing:2.4px;color:var(--orange);font-weight:700;margin:24px 0 10px}
+.login-card h1{font:700 clamp(32px,4vw,48px)/1.08 'Space Grotesk';letter-spacing:-1.8px;margin:0}
+.login-card h1 em,.art-copy em{font-style:normal;color:#ff986d}
+.muted{color:var(--muted)}
+.intro{font-size:14px;margin:18px 0 30px}
+.login-card label{display:block;font-size:12px;color:#c3c9db;margin:16px 0 8px}
+.login-card input,.field,.select-field,.text-field{width:100%;background:#0b1120;border:1px solid var(--line);border-radius:11px;padding:13px 14px;color:#fff;outline:none;transition:.2s}
+.login-card input:focus,.field:focus,.select-field:focus,.text-field:focus{border-color:#8d79ff;box-shadow:0 0 0 3px #8d79ff22}
+.password-box{position:relative}
+.password-box input{padding-right:70px}
+.eye{position:absolute;right:8px;top:7px;background:transparent;color:var(--muted);border:0;font-size:11px}
+.primary-btn{border:0;border-radius:11px;background:linear-gradient(110deg,#ff794d,#e94f80);color:white;font-weight:700;padding:14px 18px;box-shadow:0 9px 24px #ff684333}
+.primary-btn span{float:right}
+.full{width:100%;margin-top:24px}
+.error{color:#ff8c8c;font-size:12px;min-height:16px}
+.login-foot{margin-top:26px;color:#727d99;font-size:11px}
+.status-dot,.live-pill i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#59d69b;margin-right:7px;box-shadow:0 0 12px #59d69b}
+.login-art{height:610px;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,#151c36,#211b3c 55%,#171629)}
+.login-art:before{content:"";position:absolute;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb17b,#e95a50 28%,#713f84 65%,#211d46 75%);right:-65px;top:90px;box-shadow:0 0 90px #ff754855}
+.planet{position:absolute;width:300px;height:300px;border-radius:50%;right:0;top:160px;background:radial-gradient(circle at 35% 30%,#ffbd8b,#e45c50 38%,#743f84 75%);filter:drop-shadow(0 0 55px #ff764955)}
+.planet:after{content:"";position:absolute;inset:45% -18%;height:55px;border:9px solid #d7a5c9;border-left-color:#a879a9;border-right-color:#f4b2a0;border-radius:50%;transform:rotate(-22deg);box-shadow:0 0 20px #d49aca}
+.orbit{position:absolute;border:1px solid #b1a4ff55;border-radius:50%;z-index:2;transform:rotate(-24deg)}
+.orbit-one{width:480px;height:170px;right:-70px;top:235px}
+.orbit-two{width:560px;height:220px;right:-100px;top:205px;transform:rotate(18deg)}
+.planet-small{position:absolute;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#b3e8ff,#5273bd);right:90px;top:110px;box-shadow:0 0 30px #85baff}
+.art-copy{position:absolute;left:42px;bottom:110px;z-index:3}
+.tag{font-size:9px;letter-spacing:2px;color:#d3c8ff;border:1px solid #b3a5ff55;border-radius:30px;padding:8px 12px}
+.art-copy h2{font:700 42px/1.05 'Space Grotesk';margin:22px 0 10px}
+.art-copy p{color:#c0bdd5;font-size:13px}
+.art-bottom{position:absolute;bottom:25px;left:42px;right:42px;display:flex;justify-content:space-between;color:#a39dbf;font-size:9px;letter-spacing:1.4px}
+.app-shell{position:relative;z-index:1;min-height:100vh;display:flex}
+.sidebar{width:250px;flex-shrink:0;background:rgba(12,17,31,.94);border-right:1px solid var(--line);padding:26px 17px;display:flex;flex-direction:column;min-height:100vh}
+.side-brand{display:flex;align-items:center;gap:12px;padding:0 8px 30px}
+.brand-mark.small{width:38px;height:38px;border-radius:12px;font-size:20px}
+.side-brand b{font:700 14px 'Space Grotesk';letter-spacing:1px;display:block}
+.side-brand small{font-size:9px;color:var(--muted);letter-spacing:2px}
+.user-mini{display:flex;align-items:center;gap:11px;padding:14px 10px;background:#ffffff08;border:1px solid var(--line);border-radius:13px;margin-bottom:25px}
+.avatar,.top-avatar{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#ff895b,#8d79ff);display:grid;place-items:center;font-weight:700}
+.user-mini b{font-size:12px;display:block}
+.user-mini small{font-size:10px;color:var(--muted)}
+nav{display:grid;gap:6px}
+.nav-btn{display:flex;align-items:center;gap:12px;border:0;background:transparent;color:#9ba5c0;padding:12px 13px;border-radius:10px;text-align:left;font-size:12px}
+.nav-btn .nav-icon{width:18px;text-align:center;font-size:15px}
+.nav-btn:hover,.nav-btn.active{background:linear-gradient(90deg,#8d79ff25,#ff754810);color:#fff}
+.nav-btn.active{border-left:2px solid var(--orange)}
+.logout-btn{margin-top:auto;background:#ffffff08;border:1px solid var(--line);border-radius:10px;color:#d4d8e8;padding:12px;text-align:left}
+.logout-btn span{margin-left:8px;font-size:12px}
+.sidebar-bottom{font-size:8px;letter-spacing:1.3px;color:#56617d;line-height:1.7;margin:18px 7px 0}
+.main-area{flex:1;min-width:0;padding:0 34px 40px}
+.topbar{height:105px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.topbar .eyebrow{margin:0 0 7px;font-size:9px}
+.topbar h2{font:600 25px 'Space Grotesk';margin:0}
+.top-right{display:flex;align-items:center;gap:18px}
+.live-pill{font-size:10px;color:#aeb8d1;border:1px solid var(--line);padding:8px 12px;border-radius:30px}
+.live-pill i{width:6px;height:6px}
+.top-avatar{width:37px;height:37px}
+.content{padding-top:27px;max-width:1450px;margin:auto}
+.welcome{display:flex;justify-content:space-between;align-items:center;padding:27px 30px;border:1px solid #a28dff2c;border-radius:18px;background:linear-gradient(105deg,#242044,#171c34 65%,#24203b);position:relative;overflow:hidden}
+.welcome:after{content:"✦";position:absolute;right:10%;top:-44px;font-size:180px;color:#ffffff0b}
+.welcome h3{font:600 24px 'Space Grotesk';margin:7px 0}
+.welcome p{font-size:12px;color:#b5bad0;margin:0}
+.welcome .eyebrow{margin:0}
+.welcome-art{font-size:48px;z-index:1}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}
+.stat-card,.panel{background:rgba(17,23,41,.88);border:1px solid var(--line);border-radius:15px;padding:19px}
+.stat-card small{color:var(--muted);font-size:11px}
+.stat-card strong{display:block;font:600 28px 'Space Grotesk';margin:9px 0 3px}
+.stat-card span{font-size:10px;color:#7f8aa8}
+.panel{margin-top:17px}
+.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}
+.panel h3,.panel-head h3{font:600 15px 'Space Grotesk';margin:0}
+.panel-head p{font-size:11px;color:var(--muted);margin:5px 0 0}
+.grid-two{display:grid;grid-template-columns:1.2fr .8fr;gap:17px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:11px}
+th{text-align:left;color:#8994b0;font-weight:500;padding:11px 9px;border-bottom:1px solid var(--line)}
+td{padding:13px 9px;border-bottom:1px solid #ffffff0a;color:#dce1f0}
+tr:last-child td{border-bottom:0}
+.pill{display:inline-block;padding:5px 8px;border-radius:20px;font-size:9px;background:#8d79ff20;color:#bcb0ff}
+.pill.green{background:#4ed6a01a;color:#6fe0ae}
+.pill.orange{background:#ff9b571a;color:#ffb17d}
+.pill.red{background:#ff66661a;color:#ff9292}
+.action-btn,.secondary-btn,.danger-btn{border:1px solid var(--line);background:#ffffff08;color:#e4e8f5;border-radius:8px;padding:8px 11px;font-size:10px}
+.action-btn:hover,.secondary-btn:hover{border-color:#8d79ff}
+.danger-btn{color:#ff9c9c}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.toolbar .field{max-width:280px}
+.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.form-group label{display:block;color:#aab3cb;font-size:10px;margin-bottom:7px}
+.form-group.full-span{grid-column:1/-1}
+.select-field{appearance:none}
+.text-field{min-height:90px;resize:vertical}
+.submit-row{display:flex;justify-content:flex-end;margin-top:13px}
+.primary-btn.compact{margin:0;padding:10px 15px;font-size:11px}
+.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.course-card{background:linear-gradient(145deg,#1c2540,#141a2d);border:1px solid var(--line);border-radius:15px;padding:18px;min-height:165px;position:relative;overflow:hidden}
+.course-card:after{content:"✦";position:absolute;right:12px;top:5px;color:#ffffff16;font-size:70px}
+.course-icon{font-size:24px}
+.course-card h4{font:600 15px 'Space Grotesk';margin:12px 0 5px}
+.course-card p{color:var(--muted);font-size:10px;margin:0 0 14px}
+.course-card button{position:relative;z-index:2}
+.empty{padding:28px;text-align:center;color:var(--muted);font-size:12px}
+.notice{border:1px solid #55d6e833;background:#55d6e80b;border-radius:12px;padding:13px;color:#b7dce4;font-size:11px;margin-bottom:15px}
+.homework-card{padding:16px;border:1px solid var(--line);background:#ffffff05;border-radius:12px;margin-bottom:10px}
+.homework-card h4{margin:0 0 6px;font-size:13px}
+.homework-card p{font-size:11px;color:var(--muted);margin:4px 0}
+.homework-card .hw-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.modal-backdrop{position:fixed;inset:0;background:#02040bc9;display:grid;place-items:center;z-index:20;padding:20px}
+.modal{width:min(520px,100%);background:#141b2e;border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:0 25px 80px #0009}
+.modal h3{font:600 18px 'Space Grotesk';margin:0 0 18px}
+.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}
+.toast{position:fixed;right:25px;bottom:25px;background:#202b43;border:1px solid #7e72c5;color:white;padding:12px 17px;border-radius:10px;font-size:12px;z-index:50;opacity:0;transform:translateY(12px);transition:.25s;pointer-events:none}
+.toast.show{opacity:1;transform:translateY(0)}
+.small-muted{font-size:10px;color:var(--muted)}
+.link{color:#a99cff;text-decoration:none}
+.attendance-select{background:#0b1120;color:#fff;border:1px solid var(--line);border-radius:7px;padding:6px;font-size:10px}
+@media(max-width:900px){
+  .login-wrap{grid-template-columns:1fr;max-width:560px}
+  .login-art{display:none}
+  .sidebar{width:205px}
+  .main-area{padding:0 20px 30px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .course-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:620px){
+  .login-wrap{padding:18px}
+  .login-card{padding:30px 23px}
+  .app-shell{display:block}
+  .sidebar{width:100%;min-height:auto;padding:13px;display:block;border-right:0;border-bottom:1px solid var(--line)}
+  .side-brand{padding-bottom:12px}
+  .user-mini{margin-bottom:10px}
+  .sidebar nav{display:flex;overflow:auto}
+  .nav-btn{white-space:nowrap;padding:9px}
+  .logout-btn{position:absolute;right:14px;top:15px;padding:9px}
+  .logout-btn span{display:none}
+  .sidebar-bottom{display:none}
+  .main-area{padding:0 13px 25px}
+  .topbar{height:82px}
+  .topbar h2{font-size:20px}
+  .live-pill{display:none}
+  .welcome{padding:20px}
+  .welcome h3{font-size:19px}
+  .welcome-art{font-size:34px}
+  .stats{gap:9px}
+  .stat-card{padding:13px}
+  .stat-card strong{font-size:23px}
+  .grid-two,.form-grid{grid-template-columns:1fr}
+  .course-grid{grid-template-columns:1fr}
+  .form-group.full-span{grid-column:auto}
+}
